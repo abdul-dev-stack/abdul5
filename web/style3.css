@@ -1,0 +1,220 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+body{
+    position: fixed;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(12/1fr);
+    grid-template-rows: 100px 600px 50px;
+}
+.header,.menu,.content,.side,.footer{
+    border: 1px solid black;
+    cursor: pointer;
+ }
+
+.header{
+    grid-column: 1/13;
+    background-color: blue;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.wall img{
+   height: 300px;
+   width: 300px;
+   border-radius: 100px 0px;
+}
+
+.flex{
+    margin-top: 30px;
+    display: flex;
+}
+ 
+.hero-text p{
+    color: black;
+    margin: 30px;
+    width: 60%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (max-width){
+    .header h1{
+   font-size: x-large;
+   padding: 20px;
+   text-align: center;
+}
+}
+
+nav ul{
+    list-style: none;
+    display: block;
+
+}
+li a{
+    
+    color: white;
+}
+li{
+    width: 100%;
+}
+a{
+    width: 100%;
+}
+
+li a:hover{
+background-color: aliceblue;
+color: blue;
+width: 100%;
+height: 50%;
+
+}
+
+
+
+
+.menu{
+    grid-column: 1/2;
+    padding: 20px;
+    background-color: blue;
+}
+.content{
+    grid-column: 2/12;
+    padding: 20px;
+    overflow-y: scroll; 
+}
+
+.h1 {
+    margin: 20px;
+    color: blue;
+    margin-bottom: 10%;
+}
+
+
+button a{
+    border: none;
+    margin: 10px;
+    color: aliceblue;
+   
+}
+
+button{
+    background-color: blue;
+    height: 40px;
+     margin-top: 10%;
+}
+
+#hero-secton h1{
+width: 50%;
+background-color: black;
+margin-bottom: 30px;
+
+}
+
+#about-section{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-top: 20px;
+    align-items: center;
+}
+
+#about-section h1{
+   text-align: center;
+   margin: 10px;
+   
+}
+
+#about-section div{
+    margin: 10px;
+    padding: 20px;
+    background-color: rgba(250, 245, 245, 0.578);
+    border-radius: 10px;
+    color: blue;
+    border: 1px solid blue;
+}
+
+#about-section div:hover{
+    border-left:10px solid blue ;
+    translate: initial;
+    cursor: pointer;
+}
+
+
+#project1,#project2,#project3{
+  margin: 40px 0;
+  border-left:5px solid blue ;
+  padding: 10px;
+}
+#project1:hover,#project2:hover,#project3:hover{
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+}
+.person{
+    margin-top: 10px;
+}
+
+#experience{
+    padding: 20px;
+    background-color: blue;
+    color: aliceblue;
+     border-radius: 10px;
+}
+#experience p{
+    text-align: center;
+    margin-bottom: 10px;
+    
+}
+
+#testmonials{
+    padding: 20px;
+    background-color: blue;
+    color: aliceblue;
+     border-radius: 10px;
+     margin: 20px;
+}
+
+.side{
+    padding: 10px;
+
+}
+.side,input{
+    
+     height: 30px; 
+    width: 90%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+textarea{
+    width: 90%;
+     border-radius: 5px;
+}
+.side button{
+    border: none;
+     height: 30px; 
+    width: 100%;
+    margin-bottom: 10px;
+     border-radius: 5px;
+     color: white;
+}
+
+.footer{
+    grid-column:1/13 ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width:700px) {
+    #about-section{
+        display: block;
+    }
+}

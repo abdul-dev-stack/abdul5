@@ -1,0 +1,152 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 15vh;
+    width: 100%;
+    background-color: black;
+    color: blueviolet;
+    border-bottom: 5px solid;
+    position: fixed;
+    z-index: 99;
+    margin-bottom: 20px;
+}
+nav ul {
+    display: flex;
+    
+
+
+}
+
+li a{
+    margin: 10px;
+    color: blueviolet;
+}
+
+input{
+    height: 30px;
+    width: 200%;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    background-image: url(/image/ple1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.buttons{
+    padding: 30px;
+    cursor: pointer;
+}
+
+
+.container{
+    min-height: 90vh;
+    background-color: black;
+    margin-top: 20px;
+}
+.glass{
+    padding: 30px 0;
+    display: flex;
+    justify-content: center;
+     margin-top: 20px;
+}
+.hero-text{
+    height: 500px;
+    width: 700px;
+    background-color: rgba(240, 248, 255, 0.196);
+    z-index: 4;
+    backdrop-filter: blur(10px);
+    padding: 20px;
+     margin-top: 60px;
+}
+.glass-text{
+    width: 50%;
+    padding: 30px;
+}
+.glass-tex p{
+    margin: 40px;
+}
+.glass-tex h1{
+    color: blueviolet;
+}
+button{
+    padding: 20px;
+    background-color: blueviolet;
+    border: none;
+    gap: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    animation: button 5s infinite;
+    animation: delay 1ms;
+    margin-top: 40px;
+}
+
+.hero-text{
+display: flex;
+width: 100%;
+justify-content: space-between;
+overflow: hidden;
+}
+
+.image img{
+    height: 300px;
+    width: 300px;
+    border-radius: 200px;
+     margin-top: 20px;
+    animation: ple 5s infinite;
+    animation-delay: 10s;
+}
+
+@keyframes ple{
+    0%,25%{
+        background-image: url(/image/ple1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transform: rotate(360deg);
+    }
+
+    50%{
+         background-image: url(/image/ple1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    }
+}
+
+button a{
+    color: aliceblue;
+    animation: button 5s infinite;
+    animation-delay: 1ms;
+}
+@keyframes button{
+    0%,25%{
+        /* background-color:lightsalmon; */
+    }
+
+    50%{
+        /* background-color: rgb(234, 255, 0); */
+        color: black;
+        transform: rotateX(360deg);
+    }
+}
+
+@media (max-width:756px) {
+    input{
+        width: 100%;
+    }
+
+   nav ul{
+    display: none;
+   }
+}
+

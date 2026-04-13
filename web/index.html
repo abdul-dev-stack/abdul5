@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="main-container">
+        <div class="sidebar">
+            <div class="hide-div">
+            <i id="hide" onclick="hidesidebar()" class="fa-solid fa-less-than" style="color: #040b0b;"></i>
+            </div>
+         <div class="gallery">
+            <img class="mumin" src="/img/ple2.jpg" alt="pic">
+          <h2>IBRAHIM ABDUL <br> MUMIN</h2>
+        <p>Let's Connect</p>
+        
+        </div>
+
+       <div class="links">
+      <i class="fa-brands fa-github" style="color: #fdfcfc;"></i>
+      <i class="fa-brands fa-linkedin" style="color: #fefdfd;"></i>
+      <i class="fa-brands fa-instagram" style="color: #fcfcfd;"></i>
+      <i class="fa-brands fa-figma" style="color: #fcfcfc;"></i>
+      <i class="fa-brands fa-wordpress" style="color: #f2f2f3;"></i>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#about">Services</a></li>
+                <li><a href="#Services">My Tech Stact <i class="fa-solid fa-mug-hot" style="color: #ffffff;"></i></a></li>
+                <li><a href="#my-work">Portfolio <i class="fa-solid fa-folder" style="color: #fcfcfc;"></i></a></li>
+                <li><a href="#testmonials">Testmonials <i class="fa-regular fa-star" style="color: #f9fafa;"></i></a></li>
+                <!-- <li><a href="#gallery">Gallery</a></li> -->
+                <li><a href="#contact">Contact <i class="fa-solid fa-address-book" style="color: #fafafa;"></i></a></li>
+            </ul>
+        </nav>
+        </div>
+
+        <script>
+            function hidesidebar(){
+               const sidebar = document.querySelector('.sidebar')
+               sidebar.style.display='none'
+            }
+             function showsidebar(){
+               const sidebar = document.querySelector('.sidebar')
+               sidebar.style.display='block'
+            }
+        </script>
+
+
+        <div class="content">
+            <div class="show-div">
+            <i id="show"  onclick="showsidebar()" class="fa-solid fa-greater-than" style="color: #edeff3;"></i>
+            </div>
+            <section id="about">
+                <button><a href="#"> About Me</a></button>
+                <h1>Hello, I'm Abdul,
+                 A Web Developer.</h1>
+            <p>I create digital experiences that tackle the challenges holding businesses back, turning slow or confusing systems into fast, reliable, and visually engaging platforms. I stay on top of new tools and trends so clients benefit from modern, high-performing solutions. Every project is guided by what matters most: clarity, speed, reliability, and results.</p>
+            
+           <div class="button">
+            <div class="button1">
+               <p><i class="fa-solid fa-location-dot" style="color: #fafafa;"></i> Accra, Ghana.</p>
+            </div>
+            <div class="button2">
+            <button><i class="fa-regular fa-envelope" style="color: #fafcff;"></i> Email</button>
+            <button><i class="fa-solid fa-file" style="color: #f4f6fb;"></i> Resume</button>
+          </div>
+        </div>
+
+        <div class="complex">
+            <div class="div1">
+                <h3>Exprience</h3>
+            </div>
+            <div class="div2">
+                <h3>Education</h3>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="secti">
+            <p>2026 - preesent</p>
+            <h1>Beolux Beauty</h1>
+            <p>Web Design and Digital Marketing</p>
+            <ul>
+                <li class="ul">Country-Based Pricing: Implemented a dynamic pricing system to display product prices based on the customer’s location.</li>
+                <li class="ul">Email Marketing Integration: Set up automated email campaigns and opt-in forms to support customer engagement and drive sales.</li>
+                <li class="ul">Weight-Based Shipping: Integrated shipping options that calculate costs based on product weight for accurate checkout fees.</li>
+                <li class="ul">SEO Optimization: Applied SEO best practices to improve search engine visibility and attract organic traffic.</li>
+            </ul>
+            </div>
+            <div class="sect">
+                <p>2026-2027</p>
+                <h1>Geovision Services</h1>
+                <p>Web Design and SEO Optimization</p>
+            <ul>
+                <li class="ul">Website Design: Developed a modern, responsive website to showcase event management, conference planning, and corporate services.</li>
+                <li class="ul">Search Engine Optimization: Implemented on-page and off-page SEO strategies to boost rankings for keywords like “event management company in Ghana.”.</li>
+                <li class="ul">Content Optimization: Structured and optimized content for higher visibility across Google and AI search results.</li>
+                <li class="ul">Performance Tracking: Monitored analytics to improve user engagement and lead conversions.</li> 
+            </ul>
+            </div>
+        </div>
+        </section>
+
+        <section id="Services">
+            <h1>What I Do</h1>
+            <p>I offer a range of digital solutions</p>
+            <div class="offer">
+                <div class="offer-div1">
+                    <i class="fa-regular fa-laptop" style="color: #f3f4f7;"></i>
+                    <h4>Web Development</h4>
+                    <p>build custom websites using the latest technologies — fast, responsive, and built to match your vision from start to finish.</p>
+                </div>
+                <div class="offer-div2">
+                    <i class="fa-light fa-snowflake" style="color: #f2f2f3;"></i>
+                    <h4>AI-Powered Digital Solutions</h4>
+                    <p>I help businesses harness the power of AI by building intelligent websites, custom chatbots, and AI agents that improve efficiency, engage customers, and automate workflows.</p>
+                </div>
+                <div class="offer-div3">
+                    <i class="fa-regular fa-sim-card" style="color: #f9fafa;"></i>
+                    <h4>Digital Marketing</h4>
+                    <p>I offer & Specialized in services like Email Marketing, Search Engine Optimization(SEO), Social Media Management, Google Ads for local Businesses</p>
+                </div>
+            </div>
+             
+
+            
+            <div class="tech">
+                <h2>My Tech Stack</h2>
+            <div class="my-tech">
+                <div class="tech1">
+                    <i class="fa-brands fa-html5" style="color: #B197FC;"></i>
+                </div>
+                <div class="tech2">
+                    <i class="fa-brands fa-css3" style="color: #B197FC;"></i>
+                </div>
+                <div class="tech3"><i class="fa-brands fa-react fa-lg" style="color: #B197FC;"></i></div>
+                <div class="tech4">
+                    <i class="fa-brands fa-wordpress" style="color: #B197FC;"></i>
+                </div>
+                <div class="tech5">
+                    <i class="fa-brands fa-figma" style="color: #B197FC;"></i>
+                </div>
+                <div class="tech6"><i class="fa-brands fa-kickstarter" style="color: #B197FC;"></i></div>
+                <div class="tech7"><i class="fa-brands fa-amazon" style="color: #B197FC;"></i></div>
+            </div>
+            </div>
+            
+            <div class="soft-skill">
+                <ul>
+                    <li class="like">Communication (Written & Verbal)</li>
+                    <li class="like">Collaboration & Teamwork</li>
+                    <li class="like">Time Management</li>
+                    <li class="like">Adaptability</li>
+                    <li class="like">Critical Thinking</li>
+                    <li class="like">Creativity & Innovation</li>
+                    <li class="like">Willingness to Learn</li>
+                    <li class="like">Analytical Thinking</li>
+                    <li class="like">eam leadership & management</li>
+                </ul>
+            </div>
+
+            <div class="other">
+                <h3>Other Skills</h3>
+                <p>I can basically do 3D modeling and visualization using tools like Blender, AutoDesk, and apply architectural concepts to bring ideas to life. I know design and graphics work with Illustrator, Photoshop, Figma, creating both digital and print-ready content. I can also handle video editing and motion graphics for commercials and social media campaigns using CapCut, Filmora, and After Effects, making content professional and engaging.</p>
+            </div>
+
+            <div class="message">
+                <p>I’m a time-conscious problem solver who delivers fast, efficient solutions without compromising quality. My biggest aspiration is to become one of Africa’s leading technologists and innovative strategists, someone who enhances existing apps and builds new, genuinely useful products. I’m preparing myself to be the kind of talent companies compete for, much like how they fight for top AI specialists worldwide. Whether shaping Africa’s tech future or stepping onto the global stage, my goal is to be a transformative force people bet on.</p>
+            </div>
+        </section>
+
+
+        
+        <section id="my-work">
+            <p class="my">My Work</p>
+            <h1>Recent Projects</h1>
+
+            <div class="fig">
+                <div class="pics1">
+                    <img class="pic1p" src="/img/designer.jpg" alt="">
+                </div>
+                <div class="pics2">
+                    <img class="pic2p" src="/img/template.jpg" alt="">
+                </div>
+                 <div class="pics3">
+                    <img class="pic3p" src="/img/Abdul1.png" alt="">
+                </div> 
+                <div class="pics4">
+                    <img class="pic4p" src="/img/coffee hub.jpg" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section id="testmonials">
+            <p class="my">Testmonials</p>
+            <h1>What clients Say</h1>
+            <div class="monia">
+                <div class="monials1">
+                    <p>"
+Mumin transformed our business with an innovative e-commerce solution. His attention to detail and dedication to quality was impressive. Highly recommended!</p>
+                </div>
+                <div class="monials2">
+                    <p>Working with <q>Mumin</q> was a game-changer for our skincare brand's website. He delivered everything on time, and the design and functionality truly captured our vision. The final result exceeded our expectations. We’ll definitely work with him again.</p>
+                </div>
+                <div class="monials3">
+                    <p>"
+Mumin brought our vision to life with his exceptional design and development skills. The project was delivered on time and within budget.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <p class="my">Get In Touch</p>
+            <h1>Let's Discuss Your Project</h1>
+            <div class="info">
+                <div class="info1">
+
+                    <h4>My Contact Information</h4>
+                    <p>Fill out the form and I will get back to you within 24 hours.</p>
+                    <div class="wrap">
+                    <div class="icon">
+                        <i class="fa-solid fa-phone" style="color: #f4f5f6;"></i>
+                    </div>
+
+                    <div class="phone">
+                        <a href="#">+233 (0) 537630697</a>
+                    </div>
+                    </div>
+
+                    <div class="wrap">
+                    <div class="icon">
+                        <i class="fa-solid fa-envelope" style="color: #fafafa;"></i>
+                    </div>
+
+                    <div class="phone">
+                        <p>Email</p>
+                        <a href="#">am6614765@gmail.com</a>
+                    </div>
+                    </div>
+
+                    <div class="wrap">
+                    <div class="icon"><i class="fa-solid fa-location-dot" style="color: #ffffff;"></i></div>
+                    <div class="phone">
+                        <p>Mt Location</p>
+                        <p><b>Accra, Ghana</b></p>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="info22">
+                    <form action="https://formspree.io/f/xgolaoqo" method="post"></form>
+                    <label for="yname">Your Name</label><br><br>
+                    <input type="text" id="yname" placeholder="abdul mumin...."><br><br>
+                    <label for="Email">Email Address</label><br><br>
+                    <input type="text" id="Email" placeholder="iamumin@example.com"><br><br>
+                    <label for="Pnumber">Phon Number (optional)</label><br><br>
+                    <input type="text" id="pn" placeholder="(123)557-5868"><br><br>
+                    <label for="ymessage">Your Message</label><br><br>
+                   <textarea  name="message" id="message" placeholder="tell me about your project"></textarea><br><br>
+                    <!-- <button class="change" type="submit">submit</button> -->
+                    <button type="submit">Send</button>
+                </div>
+
+            </div>
+
+
+            <div class="looking">
+                <h2>Looking for a Production Tools?</h2>
+                <p>I have create a free Hub for you</p>
+                <button>Discover Tools </button>
+            </div>
+
+           <div class="footer">
+            <div class="service1">
+                <h4>Services</h4>
+                <ul>
+                    <li>Web Development/ui/ux Design</li>
+                    <li>AI-Powered Digital Solutions</li>
+                    <li>Digital Marketing</li>
+                </ul>
+            </div>
+            <div class="service2">
+                <h4>Contact</h4>
+                <ul>
+                    <li>Northen Rrgion,Ghana</li>
+                    <li>am6614765@gmail.com</li>
+                    <li>+233 53 763-0697</li>
+                </ul>
+            </div>
+           </div>
+
+           <!-- <div class="cycle">
+            <div class="cycle1">
+
+            </div>
+
+            <div class="cycle2">
+                <p><i class="fa-solid fa-phone" style="color: #fafafa;"></i>Start a call</p>
+            </div>
+         </div> -->
+
+        </section>
+       
+
+        </div>
+    </div>
+
+</body>
+</html>
